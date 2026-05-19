@@ -1,0 +1,231 @@
+.header {
+  	width: 100%;
+  	height: 805px;
+  	position: relative;
+  	overflow: hidden;
+  	display: flex;
+  	flex-direction: column;
+  	align-items: center;
+  	justify-content: space-between;
+  	padding: 51px 0px 5px;
+  	box-sizing: border-box;
+  	gap: 0px;
+	background-image: url("s01.png");
+  	background-size: cover;
+  	background-repeat: no-repeat;
+  	background-position: center;
+  	text-align: left;
+  	font-size: 20px;
+  	color: #000;
+  	font-family: Inter;
+}
+.text-box-parent {
+  	width: 1179px;
+  	height: 393px;
+  	position: relative;
+}
+.text-box {
+  	position: absolute;
+  	top: 17px;
+  	left: 626px;
+  	width: 553px;
+  	height: 356px;
+}
+.hello {
+  	position: absolute;
+  	top: 0px;
+  	left: 0px;
+  	text-decoration: underline;
+  	display: inline-block;
+  	width: 63px;
+  	height: 28px;
+}
+.designing-with-purpose {
+  	position: absolute;
+  	top: 35px;
+  	left: 0px;
+  	font-size: 48px;
+  	display: inline-block;
+  	width: 553px;
+}
+.lorem-ipsum-dolor {
+  	position: absolute;
+  	top: 158px;
+  	left: 6px;
+  	font-size: 14px;
+  	display: inline-block;
+  	width: 510px;
+  	height: 183px;
+}
+.view-my-work-wrapper {
+  	position: absolute;
+  	top: 312px;
+  	left: 6px;
+  	background-color: #252323;
+  	width: 249px;
+  	height: 44px;
+  	color: #fff;
+}
+.view-my-work {
+  	position: absolute;
+  	top: 10px;
+  	left: 46px;
+}
+.photo {
+	border-radius: 30px;
+  	position: absolute;
+  	top: 0px;
+  	left: 0px;
+  	width: 607px;
+  	display: flex;
+  	flex-direction: column;
+  	align-items: flex-start;
+  	padding: 10px;
+  	box-sizing: border-box;
+	background-image: url("s01-img01.png");
+  	background-size: cover;
+  	background-position: center;
+	background-repeat: no-repeat;
+
+
+}
+.s01-img01-1-icon {
+
+  	max-width: 100%;
+	height: 373px;
+  	overflow: hidden;
+  	flex-shrink: 0;
+  	object-fit: cover;
+
+
+}
+.infobar-parent {
+  	align-self: stretch;
+  	height: 260px;
+  	position: relative;
+}
+.infobar {
+  	position: absolute;
+  	top: 0px;
+  	left: 0px;
+  	background-color: #fff;
+  	width: 100%;
+  	height: 194px;
+  	overflow: hidden;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	padding: 13px 71px;
+  	box-sizing: border-box;
+  	gap: 155px;
+}
+.my-role-parent {
+  	height: 169px;
+  	width: 430px;
+  	position: relative;
+}
+.my-role {
+  	position: relative;
+  	top: 0px;
+  	left: 0px;
+  	display: inline-block;
+  	width: 129px;
+  	height: 37px;
+}
+.lorem-ipsum-dolor2 {
+  	position: relative;
+  	top: 42px;
+  	left: 1px;
+  	font-size: 16px;
+  	display: inline-block;
+  	width: 429px;
+  	height: 127px;
+}
+.email-parent {
+  	height: 76px;
+  	width: 194px;
+  	position: relative;
+}
+.y9ewmzigmailcom {
+  	position: absolute;
+  	top: 44px;
+  	left: 3px;
+  	font-size: 16px;
+  	display: inline-block;
+  	width: 191px;
+  	height: 32px;
+}
+.follow-me-parent {
+  	height: 88px;
+  	width: 218px;
+  	position: relative;
+}
+.follow-me {
+  	position: absolute;
+  	top: 0px;
+  	left: 10px;
+  	display: inline-block;
+  	width: 126px;
+  	height: 23px;
+}
+.x-icon {
+  	position: absolute;
+	background-image: url("X.png");
+	background-repeat: no-repeat;
+	background-size: cover;
+  	top: 34px;
+  	left: 148px;
+  	width: 70px;
+  	height: 70px;
+	
+  	/* object-fit: cover; */
+}
+.facebook-icon {
+  	position: absolute;
+	background-image: url("Facebook.png");
+	background-repeat: no-repeat;
+	background-size: cover;
+  	top: 33px;
+  	left: 74px;
+  	width: 70px;
+  	height: 70px;
+  	object-fit: cover;
+}
+.instagram-icon {
+  	position: absolute;
+	background-image: url("Instagram.png");
+	background-repeat: no-repeat;
+	background-size: cover;
+  	top: 33px;
+  	left: 0px;
+  	width: 70px;
+  	height: 70px;
+  	object-fit: cover;
+}
+.footer {
+  	position: absolute;
+  	top: 194px;
+  	left: 0px;
+  	background-color: #252323;
+  	width: 100%;
+  	height: 66px;
+  	overflow: hidden;
+  	display: flex;
+  	align-items: center;
+  	justify-content: center;
+  	padding: 0px 141px;
+  	box-sizing: border-box;
+  	gap: 35px;
+  	text-align: right;
+  	font-size: 16px;
+  	color: #fff;
+}
+.miu-ebihara-all {
+  	position: relative;
+  	font-size: 12px;
+  	color: #fbfbfb;
+  	text-align: left;
+}
+.home {
+  	position: relative;
+}
